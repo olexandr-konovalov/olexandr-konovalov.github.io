@@ -26,7 +26,7 @@ the [Journal of Open Research Software](https://openresearchsoftware.metajnl.com
 and the [Journal of Software for Algebra and Geometry](https://msp.org/jsag/).
 
 A pure mathematician by training, I have completed PhD in algebra and number theory at the
-[Institute of Mathematics of the National Academy of Science of Ukraine](https://imath.kiev.ua/).
+[Institute of Mathematics of the National Academy of Science of Ukraine](https://imath.kyiv.ua/).
 After that, I started to work with (and eventually to contribute to) an open-source system [GAP](https://www.gap-system.org/), used for research and teaching in the study of groups and their
 representations, rings, algebras, semigroups, combinatorial structures,
 and other discrete mathematical objects.
