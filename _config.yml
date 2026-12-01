@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Dr. Olexandr Konovalov"
 title_separator          : "-"
 name                     : &name "Dr. Olexandr Konovalov"
-description              : &description "Lecturer at the School of Computer Science"
+description              : &description "Senior Lecturer at the School of Computer Science"
 url                      : https://olexandr-konovalov.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "olexandr-konovalov/olexandr-konovalov.github.io"
@@ -80,7 +80,7 @@ analytics:
 author:
   name             : "Dr. Olexandr Konovalov"
   avatar           : "profile.png"
-  bio              : "Lecturer at the School of Computer Science"
+  bio              : "Senior Lecturer at the School of Computer Science"
   location         : "University of St Andrews"
   employer         : 
   googlescholar    : "https://scholar.google.co.uk/citations?user=w-Jvae8AAAAJ&hl=en"
