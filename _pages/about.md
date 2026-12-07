@@ -7,7 +7,7 @@ redirect_from:
   - /about/
 ---
 
-I am a Senior Lecturer in the [School of Computer Science](https://www.cs.st-andrews.ac.uk/)
+I am a Senior Lecturer in the [School of Computer Science](https://www.st-andrews.ac.uk/computer-science/)
 of the [University of St Andrews](https://www.st-andrews.ac.uk/), where
 I am leading the [Research Software Group](https://www.st-andrews.ac.uk/computer-science/research/groups/research-software/),
 focused on interdisciplinary computational research and development of underpinning
